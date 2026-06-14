@@ -1,0 +1,44 @@
+name: appcake
+description: "Ứng dụng quản lý bán hàng bánh kem cao cấp - appcake"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Packages cần thiết cho appcake
+  fl_chart: ^1.2.0
+  flutter_slidable: ^3.0.1
+  provider: ^6.1.2
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.0.2
+  http: ^1.6.0
+  image_picker: ^1.2.1
+  socket_io_client: ^3.1.4
+  audioplayers: ^6.6.0
+  flutter_local_notifications: ^21.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets cho ảnh bánh kem (sẽ thêm sau)
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  # Nếu sau này thêm font custom thì mở phần này
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
